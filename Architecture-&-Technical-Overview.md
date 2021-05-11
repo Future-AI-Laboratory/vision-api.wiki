@@ -1,0 +1,1 @@
+Here we describe the UML Diagrams, Technical Architecture on how we developed the solution. 
